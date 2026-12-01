@@ -1,0 +1,15 @@
+# ASVspoof 2019 Logical Access (LA) Benchmark
+name: "asvspoof2019_la"
+raw_dir: "data/raw/ASVspoof2019_LA"
+train_protocol: "data/raw/ASVspoof2019_LA/ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.train.trn.txt"
+val_protocol: "data/raw/ASVspoof2019_LA/ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.dev.trl.txt"
+eval_protocol: "data/raw/ASVspoof2019_LA/ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.eval.trl.txt"
+
+train_audio_dir: "data/raw/ASVspoof2019_LA/ASVspoof2019_LA_train/flac"
+val_audio_dir: "data/raw/ASVspoof2019_LA/ASVspoof2019_LA_dev/flac"
+eval_audio_dir: "data/raw/ASVspoof2019_LA/ASVspoof2019_LA_eval/flac"
+
+speaker_disjoint: true
+target_sample_rate: 16000
+chunk_duration_sec: 4.0
+

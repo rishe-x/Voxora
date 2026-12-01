@@ -1,0 +1,28 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Markdown & Documentation
+*.md
+docs/
+
+# Model Checkpoints & Weights
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Datasets & Local Manifests
+data/raw/
+data/processed/
+data/manifests/
+
+# OS / IDE
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+# In-The-Wild Audio Deepfake Benchmark
+name: "in_the_wild"
+raw_dir: "data/raw/in_the_wild"
+meta_csv: "data/raw/in_the_wild/meta.csv"
+audio_dir: "data/raw/in_the_wild/audio"
+eval_only: true
+target_sample_rate: 16000
+

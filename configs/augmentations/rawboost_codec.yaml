@@ -1,0 +1,29 @@
+# Data Augmentation: RawBoost & Dynamic Codec Simulation
+rawboost:
+  enabled: true
+  algo: 4  # Stochastic selection: Series 1, 2, 3 or combined
+  s1_max_order: 5
+  s1_max_delay: 50
+  s2_min_threshold: 0.1
+  s2_max_threshold: 0.9
+  s3_min_alpha: -1.0
+  s3_max_alpha: 2.0
+  s3_snr_db_min: 10.0
+  s3_snr_db_max: 40.0
+
+codec:
+  enabled: true
+  p_apply: 0.5
+  p_telephony: 0.3
+  codecs:
+    - mp3_low
+    - mp3_med
+    - opus_voip
+    - telephony
+
+masking:
+  enabled: true
+  min_mask_ms: 100.0
+  max_mask_ms: 400.0
+  p_mask: 0.5
+

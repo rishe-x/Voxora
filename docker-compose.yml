@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  voxora-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: voxora_api
+    ports:
+      - "8000:8000"
+    environment:
+      - VOXORA_EER_THRESHOLD=0.50
+      - MPLCONFIGDIR=/tmp/.matplotlib
+    volumes:
+      - ./data:/app/data
+      - ./checkpoints:/app/checkpoints
+    restart: unless-stopped
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+  voxora-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: voxora_ui
+    ports:
+      - "7860:7860"
+    environment:
+      - VOXORA_EER_THRESHOLD=0.50
+      - MPLCONFIGDIR=/tmp/.matplotlib
+    volumes:
+      - ./data:/app/data
+      - ./checkpoints:/app/checkpoints
+    restart: unless-stopped
+    command: ["python", "app/ui.py"]
+

@@ -1,0 +1,17 @@
+# Alternative Backbone: Wav2Vec2-XLS-R + Conformer
+architecture: "wav2vec2_conformer"
+pretrained_name: "facebook/wav2vec2-xls-r-300m"
+in_dim: 1024
+d_model: 256
+num_blocks: 4
+nhead: 4
+d_ff: 1024
+embedding_dim: 128
+num_classes: 2
+
+loss:
+  type: "focal_am_softmax"
+  scale: 30.0
+  margin: 0.35
+  focal_gamma: 2.0
+

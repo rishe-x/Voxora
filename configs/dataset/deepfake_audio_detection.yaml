@@ -1,0 +1,7 @@
+# Hugging Face: garystafford/deepfake-audio-detection
+name: "deepfake_audio_detection"
+train_manifest: "data/manifests\train.jsonl"
+val_manifest: "data/manifests\val.jsonl"
+num_classes: 2
+target_sample_rate: 16000
+chunk_duration_sec: 4.0

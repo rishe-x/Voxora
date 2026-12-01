@@ -1,0 +1,18 @@
+# Primary SOTA Model: WavLM-Large + AASIST (Graph Attention Network)
+architecture: "wavlm_aasist"
+pretrained_name: "microsoft/wavlm-large"
+freeze_layers: 12
+in_dim: 1024
+proj_dim: 64
+embedding_dim: 128
+num_classes: 2
+num_subbands: 16
+num_time_nodes: 32
+
+loss:
+  type: "voxora_combined"
+  scale: 30.0
+  margin: 0.35
+  supcon_weight: 0.10
+  temperature: 0.07
+

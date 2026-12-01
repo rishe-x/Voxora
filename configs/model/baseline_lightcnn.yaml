@@ -1,0 +1,21 @@
+# Baseline Model: LFCC + LightCNN-29
+architecture: "lightcnn"
+in_channels: 1
+embedding_dim: 128
+num_classes: 2
+
+features:
+  type: "lfcc"
+  sample_rate: 16000
+  win_len_ms: 25.0
+  hop_len_ms: 10.0
+  n_fft: 512
+  num_filters: 60
+  num_ceps: 20
+  with_deltas: true
+
+loss:
+  type: "am_softmax"
+  scale: 30.0
+  margin: 0.35
+

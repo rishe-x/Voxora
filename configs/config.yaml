@@ -1,0 +1,37 @@
+# Voxora Master Configuration (Hydra)
+defaults:
+  - model: wavlm_aasist
+  - dataset: asvspoof2019_la
+  - augmentations: rawboost_codec
+  - _self_
+
+project:
+  name: "voxora-audio-deepfake-detector"
+  version: "1.0.0"
+  seed: 42
+
+training:
+  epochs: 25
+  batch_size: 16
+  gradient_accumulation_steps: 2
+  lr_frontend: 1.0e-6
+  lr_backend: 1.0e-4
+  min_lr: 1.0e-7
+  weight_decay: 1.0e-4
+  warmup_epochs: 2
+  max_grad_norm: 1.0
+  use_amp: true
+  device: "cuda"
+  output_dir: "checkpoints"
+  early_stopping_patience: 5
+  log_interval: 20
+  use_wandb: false
+  wandb_project: "voxora-deepfake-detector"
+
+inference:
+  chunk_duration_sec: 4.0
+  hop_duration_sec: 2.0
+  aggregation_strategy: "max_pool"
+  eer_threshold: 0.50
+  apply_vad: true
+

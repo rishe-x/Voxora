@@ -1,0 +1,12 @@
+# ASVspoof 2021 Deepfake (DF) Evaluation Benchmark
+name: "asvspoof2021_df"
+raw_dir: "data/raw/ASVspoof2021_DF"
+eval_protocol: "data/raw/ASVspoof2021_DF/keys/ASVspoof2021_DF_eval_trial_metadata.txt"
+eval_audio_dir: "data/raw/ASVspoof2021_DF/flac"
+
+lossy_codecs_included:
+  - mp3
+  - m4a
+  - ogg
+target_sample_rate: 16000
+
